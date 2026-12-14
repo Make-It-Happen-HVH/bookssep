@@ -1,1 +1,1 @@
-window.BOOKSSEP_CONFIG = { url: 'YOUR_SUPABASE_URL', key: 'YOUR_SUPABASE_PUBLISHABLE_KEY' };
+window.BOOKSSEP_CONFIG = { url: 'https://olwcnrsnqtfatqgpmymx.supabase.co', key: 'sb_publishable_0EBjF26jckQaugmRrEuqcA_mWdKGuIR' };
